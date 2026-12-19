@@ -1,0 +1,26 @@
+{
+  "name": "embodied-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "WhaleLife 具身中枢：统一表演帧；物理孪生、2D/3D 皮套与 Home Assistant 桥接统一走 WebSocket",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 tests/*.test.ts",
+    "demo": "node src/cli.ts",
+    "server": "node src/server.ts",
+    "ha-bridge": "node src/ha-bridge-cli.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0"
+  }
+}
